@@ -189,4 +189,6 @@ Tous les points du cahier des charges ont été réalisés, avec en plus le mode
 
 ## Auteurs
 
-<!-- À compléter : noms / pseudos GitHub de l'équipe -->
+Louan Cararon
+Elouan Ledu
+Youcheng Song
